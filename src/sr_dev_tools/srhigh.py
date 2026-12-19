@@ -853,7 +853,7 @@ def add_platform_flags(parser: argparse.ArgumentParser) -> None:
     }
     for platform, desc in descriptions.items():
         group.add_argument(f"--{platform}", dest="platform", action="store_const", const=platform,
-                           help=f"Target {platform}")
+                           help=f"Target {desc}")
 
 def parse_args() -> argparse.Namespace:
     """Construct parser and return arguments."""
